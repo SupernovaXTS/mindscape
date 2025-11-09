@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "mindscape",
+  "version": "${version}",
+  "name": "Mindscape",
+  "description": "Mindscape addon for Hex Casting",
+  "authors": [
+    "SupernovaXTS"
+  ],
+  "contact": {
+    "homepage": "https://supernovaxts.github.io/mindscape",
+    "sources": "https://github.com/SupernovaXTS/mindscape"
+  },
+  "license": "MIT",
+  "icon": "assets/mindscape/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [{
+      "adapter": "kotlin",
+      "value": "io.github.supernovaxts.mindscape.fabric.FabricMindscape"
+    }],
+    "client": [{
+      "adapter": "kotlin",
+      "value": "io.github.supernovaxts.mindscape.fabric.FabricMindscapeClient"
+    }],
+    "server": [{
+      "adapter": "kotlin",
+      "value": "io.github.supernovaxts.mindscape.fabric.FabricMindscapeServer"
+    }],
+    "fabric-datagen": [{
+      "adapter": "kotlin",
+      "value": "io.github.supernovaxts.mindscape.fabric.datagen.FabricMindscapeDatagen"
+    }],
+    "modmenu": [{
+      "adapter": "kotlin",
+      "value": "io.github.supernovaxts.mindscape.fabric.FabricMindscapeModMenu"
+    }]
+  },
+  "mixins": [
+    "mindscape-common.mixins.json",
+    "mindscape-fabric.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "${versions.minecraft}",
+    "fabricloader": ">=${versions.fabric_loader}",
+    "fabric-api": ">=${versions.fabric_api}",
+    "fabric-language-kotlin": ">=${versions.kotlin_fabric}",
+    "architectury": ">=${versions.architectury}",
+    "hexcasting": ">=${versions.hexcasting_dependency}",
+    "cloth-config": ">=${versions.clothConfig}"
+  },
+  "suggests": {
+    "modmenu": ">=${versions.modMenu}"
+  }
+}

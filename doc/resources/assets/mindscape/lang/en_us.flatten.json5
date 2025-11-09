@@ -1,0 +1,8 @@
+{
+  hexdoc: {
+    mindscape: {
+      title: "Mindscape Book",
+      description: "Mindscape addon for Hex Casting",
+    },
+  }
+}
